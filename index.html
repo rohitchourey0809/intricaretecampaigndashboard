@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-left">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h2>Frontend Task</h2>
+                    </div>
+
+                    <i class="fa-regular fa-circle-question"></i>
+                </div>
+
+                <!-- Menu -->
+                <div class="menu">
+
+                    <div class="menu-item active">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <span>Campaign</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom User -->
+            <div>
+
+                <div class="profile-card">
+
+                    <div class="profile-top">
+
+                        <img src="https://i.pravatar.cc/100" alt="profile">
+
+                        <div class="profile-info">
+                            <h4>John Doe</h4>
+                            <p>Admin</p>
+                        </div>
+
+                        <i class="fa-solid fa-arrow-right-from-bracket logout"></i>
+
+                    </div>
+
+                    <div class="email-box">
+                        <span>Email</span>
+                        <p>johndoe@gmail.com</p>
+                    </div>
+
+                </div>
+
+                <!-- Theme -->
+                <div class="theme-switch">
+
+                    <button class="theme-btn active-theme">
+                        <i class="fa-regular fa-sun"></i>
+                        Light
+                    </button>
+
+                    <button class="theme-btn">
+                        <i class="fa-regular fa-moon"></i>
+                        Dark
+                    </button>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main-content">
+
+            <!-- NAVBAR -->
+            <header class="navbar">
+
+                <div class="breadcrumb">
+                    <span class="active-link">Campaign</span>
+                    <span>›</span>
+                    <span>Advance Campaign</span>
+                </div>
+
+                <div class="nav-user">
+
+                    <div class="nav-user-text">
+                        <h4>John Doe</h4>
+                        <p>Admin</p>
+                    </div>
+
+                    <img src="https://i.pravatar.cc/80" alt="">
+
+                </div>
+
+            </header>
+
+            <!-- CONTENT -->
+            <section class="content-layout">
+
+                <!-- Steps -->
+                <div class="steps">
+
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <span>Define Target Audience</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                        <span>Sender Profiles</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-gear"></i>
+                        </div>
+                        <span>Settings</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+
+                    <div class="step active-step">
+                        <div class="step-icon active-icon">
+                            <i class="fa-regular fa-chart-bar"></i>
+                        </div>
+                        <span>Stats</span>
+                    </div>
+
+                </div>
+
+                <!-- Empty State -->
+                <div class="empty-state">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/4149/4149673.png" alt="">
+
+                    <h2>No Stats Yet</h2>
+
+                    <p>
+                        Once Campaign is launched, Statistics will be shown here.
+                    </p>
+
+                    <button class="launch-btn">
+                        <i class="fa-solid fa-rocket"></i>
+                        Launch Campaign
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
